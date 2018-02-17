@@ -1,0 +1,2 @@
+# baze podataka
+Mirko Vadlja
