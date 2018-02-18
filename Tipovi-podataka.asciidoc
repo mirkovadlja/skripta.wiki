@@ -1,6 +1,6 @@
 # Tipovi podataka
 
-CHAR( )	        String fiksne dužine od 0 do 255 znakova.
+CHAR( )	        String fiksne dužine od 0 do 255 znakova.<br />
 VARCHAR( )	String promjenjive dužine od 0 do 255 znakova
 TINYTEXT	String maksimalne dužine 255 znakova.
 TEXT	        String maksimalne dužine 65535 znakova.
