@@ -1,4 +1,4 @@
-# Tipovi podataka
+* # Tipovi podataka
 
 CHAR( )	        String fiksne dužine od 0 do 255 znakova.</br>
 VARCHAR( )	String promjenjive dužine od 0 do 255 znakova
