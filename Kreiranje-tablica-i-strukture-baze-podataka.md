@@ -12,4 +12,5 @@ CREATE TABLE korisnik(
 sifra INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
 ime varchar(50) NOT NULL,
 prezime varchar(50)
-)```
+)
+```
