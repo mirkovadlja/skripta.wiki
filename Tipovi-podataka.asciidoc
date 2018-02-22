@@ -20,6 +20,6 @@
 * DOUBLE( , )   Veći broj s pomičnim zarezom.
 
 
-Napomena: 
+### Napomena: 
 Tekstualni tip podatka CHAR() se koristi tako da se u zagradi definira točna dužina stringa odnosno točan broj znakova, npr. OIB koji je uvijek fiksne dužine od 11 znakova je tipa CHAR(11). Kod tipa VARCHAR() unutar zagrade se definira maksimalana dužina stringa no podatak koji se sprema u njega ne mora biti te dužine nego može biti i manji, npr često se za imena koristi VARCHAR(50) jer se pretrostavlja da ime nije duže od toga a u većini slučajeva je puno kraće.
 Numerički tip podataka DECIMAL( , ) se koristi tako da se na prvo mjesto u zagradi stavi koliko će znamenki biti ispred decimalne točke, dok se iza zareza stavlja broj koliko će biti znamenaka poslje decimalne točke, npr najčešće se koristi DECIMAL(18,2) za cijene i sl. jer su nam dovoljne 2 decimale dok iznos ispred točke ne prelazi 18 znamenki.
