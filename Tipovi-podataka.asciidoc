@@ -1,6 +1,5 @@
-# Tipovi podataka
-
-* CHAR( )	        String fiksne dužine od 0 do 255 znakova.</br>
+# Tekstualni tipovi podataka
+* CHAR( )	String fiksne dužine od 0 do 255 znakova.
 * VARCHAR( )	String promjenjive dužine od 0 do 255 znakova
 * TINYTEXT	String maksimalne dužine 255 znakova.
 * TEXT	        String maksimalne dužine 65535 znakova.
@@ -9,3 +8,18 @@
 * MEDIUMBLOB	String maksimalne dužine 16777215 znakova.
 * LONGTEXT	String maksimalne dužine 4294967295 znakova.
 * LONGBLOB	String maksimalne dužine 4294967295 znakova.
+
+#Numerički tipovi podataka
+* TINYINT( )    Cijeli brojevi od -128 do 127 normal, 0 do 255 UNSIGNED
+* SMALLINT( )   Cijeli brojevi od -32768 do 32767 normal, 0 do 65535 UNSIGNED
+* MEDIUMINT( )  Cijeli brojevi od -8388608 do 8388607 normal, 0 do 16777215 UNSIGNED
+* INT( )        Cijeli brojevi od -2147483648 do 2147483647 normal, 0 do 4294967295 UNSIGNED
+* BIGINT( )     Ciejli brojevi od -9223372036854775808 do 9223372036854775807 normal, 0 do 18446744073709551615 UNSIGNED
+* DECIMAL( , )  Decimalni broj 
+* FLOAT         Manji broj s pomičnim zarezom.
+* DOUBLE( , )   Veći broj s pomičnim zarezom.
+
+
+Napomena: 
+Tekstualni tip podatka CHAR() se koristi tako da se u zagradi definira točna dužina stringa odnosno točan broj znakova, npr. OIB koji je uvijek fiksne dužine od 11 znakova je tipa CHAR(11). Kod tipa VARCHAR() unutar zagrade se definira maksimalana dužina stringa no podatak koji se sprema u njega ne mora biti te dužine nego može biti i manji, npr često se za imena koristi VARCHAR(50) jer se pretrostavlja da ime nije duže od toga a u većini slučajeva je puno kraće.
+Numerički tip podataka DECIMAL( , ) se koristi tako da se na prvo mjesto u zagradi stavi koliko će znamenki biti ispred decimalne točke, dok se iza zareza stavlja broj koliko će biti znamenaka poslje decimalne točke, npr najčešće se koristi DECIMAL(18,2) za cijene i sl. jer su nam dovoljne 2 decimale dok iznos ispred točke ne prelazi 18 znamenki.
