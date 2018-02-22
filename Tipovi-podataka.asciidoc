@@ -9,7 +9,7 @@
 * LONGTEXT	String maksimalne dužine 4294967295 znakova.
 * LONGBLOB	String maksimalne dužine 4294967295 znakova.
 
-#Numerički tipovi podataka
+# Numerički tipovi podataka
 * TINYINT( )    Cijeli brojevi od -128 do 127 normal, 0 do 255 UNSIGNED
 * SMALLINT( )   Cijeli brojevi od -32768 do 32767 normal, 0 do 65535 UNSIGNED
 * MEDIUMINT( )  Cijeli brojevi od -8388608 do 8388607 normal, 0 do 16777215 UNSIGNED
