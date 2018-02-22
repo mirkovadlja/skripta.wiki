@@ -7,7 +7,8 @@ Baza podataka nakon samog kreiranja ne sadrži nikakve tablice, podatke niti bil
 ### Polja tablice
 Unutar zagrada naredbe _CREATE TABLE ime-tablice()_ se definiraju polja te njihova svojstva i to na naćin da prvo napišemo ime polja, tip podatka polja te dodatne informacije kao što su dopuštamo li NULL vrijednosti unutar tog polja, primarne ključeve i sl. 
 Primjer:
-```CREATE TABLE korisnik(
+```mysql
+CREATE TABLE korisnik(
 sifra INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
 ime varchar(50) NOT NULL,
 prezime varchar(50)
