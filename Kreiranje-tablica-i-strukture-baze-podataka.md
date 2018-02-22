@@ -14,3 +14,8 @@ Primjer :`CREATE TABLE korisnik(`
 
 `prezime varchar(50)`
 `)`
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
