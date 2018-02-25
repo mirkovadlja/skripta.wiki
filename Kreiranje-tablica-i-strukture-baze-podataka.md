@@ -5,7 +5,7 @@ Nakon kreiranja baze podatka za sve daljnje akcije kao što su kreiranje tablica
 Baza podataka nakon samog kreiranja ne sadrži nikakve tablice, podatke niti bilo što te je portrebno na početku kreirati tablice u koje ćemo spremati naš podatke. Tablica se kreira naredbom _CREATE TABLE ime-tablice ()_ gdje je ime-tablice ime tablice koju kreiramo te se u zagradi definiraju polja koja će ta tablica imati te dodatna svojstva samog polja.
 
 ### Polja tablice
-Unutar zagrada naredbe _CREATE TABLE ime-tablice()_ se definiraju polja te njihova svojstva i to na naćin da prvo napišemo ime polja, tip podatka polja te dodatne informacije kao što su dopuštamo li NULL vrijednosti unutar tog polja, primarne ključeve i sl. 
+Unutar zagrada naredbe `CREATE TABLE ime-tablice()` se definiraju polja te njihova svojstva i to na naćin da prvo napišemo ime polja, tip podatka polja te dodatne informacije kao što su dopuštamo li NULL vrijednosti unutar tog polja, primarne ključeve i sl. 
 Primjer:
 ```mysql
 CREATE TABLE korisnik(
