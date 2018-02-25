@@ -18,6 +18,8 @@
 * DECIMAL( , )  Decimalni broj 
 * FLOAT         Manji broj s pomičnim zarezom.
 * DOUBLE( , )   Veći broj s pomičnim zarezom.
+* BOOL, BOOLEAN Ovi tipovi su sinonimi za TINYINT(1)  false odgovara vrednosti 0, true odgovara bilo
+kojoj vrednosti različitoj od nule
 
 ### Datum i vrijeme
 * DATE	        Datum oblika YYYY-MM-DD
