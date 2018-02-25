@@ -21,3 +21,5 @@ VALUES('Pero', 'Perić'),
 ```
 
 Više o načinima unosa pojedinih tipova podataka možete naći [ovdje](https://github.com/mirkovadlja/skripta/wiki/Tipovi-podataka)
+
+NAPOMENA: U insert naredbi moraju biti zadani svi atributi i njihove vrijednosti koji imaju NOT NULL svojstvo, odnosno koji ne smiju biti bez vrijednosti.
