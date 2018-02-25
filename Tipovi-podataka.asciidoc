@@ -9,6 +9,8 @@
 * LONGTEXT	String maksimalne dužine 4294967295 znakova.
 * LONGBLOB	String maksimalne dužine 4294967295 znakova.
 
+-NAPOMENA: tekstualni podaci u bazu se unose s jednostrukim navodnicima na naćin da riječ ili rečenica koju želimo unjeti bude unutar jednostrukih navodnika 'riječ1 riječ2'
+
 ### Numerički tipovi podataka
 * TINYINT( )    Cijeli brojevi od -128 do 127 normal, 0 do 255 UNSIGNED
 * SMALLINT( )   Cijeli brojevi od -32768 do 32767 normal, 0 do 65535 UNSIGNED
@@ -21,12 +23,15 @@
 * BOOL, BOOLEAN Ovi tipovi su sinonimi za TINYINT(1)  false odgovara vrednosti 0, true odgovara bilo
 kojoj vrednosti različitoj od nule
 
+-NAPOMENA: Decimalna vrijednos se unosi na način da se cijeli dio i decimalni odvajaju decimalnom točkom.
+
 ### Datum i vrijeme
 * DATE	        Datum oblika YYYY-MM-DD
 * DATETIME	Datum oi vrijeme oblika YYYY-MM-DD HH:MM:SS
 * TIMESTAMP	Datum i vrijeme oblika YYYYMMDDHHMMSS.
 * TIME	        Vrijeme oblika HH:MM:SS
 
+-NAPOMENA: Datum i vrijeme se unose kao i tekstualni podaci, odnosno unutar jednostrukih navodnika u formatu koji je zadan.Primjer '2018-02-01 12:00:00'
 
 ### Napomena: 
 Tekstualni tip podatka CHAR() se koristi tako da se u zagradi definira točna dužina stringa odnosno točan broj znakova, npr. OIB koji je uvijek fiksne dužine od 11 znakova je tipa CHAR(11). Kod tipa VARCHAR() unutar zagrade se definira maksimalana dužina stringa no podatak koji se sprema u njega ne mora biti te dužine nego može biti i manji, npr često se za imena koristi VARCHAR(50) jer se pretrostavlja da ime nije duže od toga a u većini slučajeva je puno kraće.
