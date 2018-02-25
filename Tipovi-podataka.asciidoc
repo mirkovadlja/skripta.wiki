@@ -1,4 +1,4 @@
-# Tekstualni tipovi podataka
+### Tekstualni tipovi podataka
 * CHAR( )	String fiksne dužine od 0 do 255 znakova.
 * VARCHAR( )	String promjenjive dužine od 0 do 255 znakova
 * TINYTEXT	String maksimalne dužine 255 znakova.
@@ -9,7 +9,7 @@
 * LONGTEXT	String maksimalne dužine 4294967295 znakova.
 * LONGBLOB	String maksimalne dužine 4294967295 znakova.
 
-# Numerički tipovi podataka
+### Numerički tipovi podataka
 * TINYINT( )    Cijeli brojevi od -128 do 127 normal, 0 do 255 UNSIGNED
 * SMALLINT( )   Cijeli brojevi od -32768 do 32767 normal, 0 do 65535 UNSIGNED
 * MEDIUMINT( )  Cijeli brojevi od -8388608 do 8388607 normal, 0 do 16777215 UNSIGNED
@@ -18,6 +18,12 @@
 * DECIMAL( , )  Decimalni broj 
 * FLOAT         Manji broj s pomičnim zarezom.
 * DOUBLE( , )   Veći broj s pomičnim zarezom.
+
+### Datum i vrijeme
+* DATE	        Datum oblika YYYY-MM-DD
+* DATETIME	Datum oi vrijeme oblika YYYY-MM-DD HH:MM:SS
+* TIMESTAMP	Datum i vrijeme oblika YYYYMMDDHHMMSS.
+* TIME	        Vrijeme oblika HH:MM:SS
 
 
 ### Napomena: 
