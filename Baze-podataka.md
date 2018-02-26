@@ -1,0 +1,6 @@
+1. [Kreiranje baze podataka](https://github.com/mirkovadlja/skripta/wiki/Kreiranje-baze-podataka)
+2. [Kreiranje tablica i strukture baze podataka](https://github.com/mirkovadlja/skripta/wiki/Kreiranje-tablica-i-strukture-baze-podataka)
+3. [Insert naredba](https://github.com/mirkovadlja/skripta/wiki/Insert-naredba)
+4. [Select naredba](https://github.com/mirkovadlja/skripta/wiki/Select-naredba)
+5. [Delete naredba](https://github.com/mirkovadlja/skripta/wiki/Delete-naredba)
+6. [Tipovi podataka](https://github.com/mirkovadlja/skripta/wiki/Tipovi-podataka)
