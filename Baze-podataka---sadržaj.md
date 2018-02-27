@@ -3,4 +3,5 @@
 3. [Insert naredba](https://github.com/mirkovadlja/skripta/wiki/Insert-naredba)
 4. [Select naredba](https://github.com/mirkovadlja/skripta/wiki/Select-naredba)
 5. [Delete naredba](https://github.com/mirkovadlja/skripta/wiki/Delete-naredba)
+7. [Update naredba](https://github.com/mirkovadlja/skripta/wiki/Update-naredba)
 6. [Tipovi podataka](https://github.com/mirkovadlja/skripta/wiki/Tipovi-podataka)
