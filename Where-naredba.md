@@ -21,3 +21,11 @@ OR grad = 'Osijek'
 
 ### LIKE
 Osim zadavanja uvjeta tako da točno znamo što tražimo i koristimo = za pronalaženje zapisa nekada želimo zapise koji sadrže određenu riječ ili određenu rečenicu, naravno kada govorimo o tekstualnom tipu podatka. Za tu svrhu koristimo `LIKE`. Ukoliko ne znamo nastavak ili ono što prethodi našem izrazu pretrage tada koristimo znak `%`.
+Primjer kada znamo kako počinje zapis koji tražimo ali ne i kako završava upit glasi `polje LIKE 'izraz%'`, obratno ako znamo kako završava li ne i počinje tada upit glasi `polje LIKE '%izraz'` i za kraj ako ne znamo gdje se unutar zapisa(teksta) nalazi koristimo `polje LIKE '%izraz%'`
+```mysql
+SELECT *
+FROM posts
+WHERE sadržaj LIKE '%pada kiša%'
+```
+Ovakav uput nam daje sve zapise koji negdje u tekstu imaju izraz "pada kiša" bez obzira gdje se u tekstu nalazi.
+
